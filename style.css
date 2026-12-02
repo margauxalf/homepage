@@ -68,7 +68,7 @@ header nav {
   font-size: 18px;
 }
 
-header nav a {
+header nav a:link {
   color: #333;
   text-decoration: none; /* no underline */
 }
