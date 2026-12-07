@@ -69,9 +69,10 @@ header nav {
   font-size: 18px;
 }
 
-header nav a:link {
+header nav a:link,
+header nav a:visited {
   color: #333;
-  text-decoration: none; /* no underline */
+  text-decoration: none;
 }
 
 header nav a:hover,
