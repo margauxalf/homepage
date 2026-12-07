@@ -6,7 +6,8 @@ html {
   scroll-behavior: smooth;
 }
 
-a:link {
+a:link,
+a:visited {
   color: #f4b074;
   background-color: transparent;
   text-decoration: none;
