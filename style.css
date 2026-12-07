@@ -13,6 +13,13 @@ a:visited {
   text-decoration: none;
 }
 
+a:link,
+a:visited {
+  color: #f4b074;
+  background-color: transparent;
+  text-decoration: none;
+}
+
 a:hover {
   color: #68ab8b;
   transition: color 0.2s;
@@ -69,7 +76,8 @@ header nav {
   font-size: 18px;
 }
 
-header nav a {
+header nav a:link,
+header nav a:visited {
   color: #333;
   text-decoration: none;
 }
